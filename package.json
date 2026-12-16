@@ -12,9 +12,7 @@
   "files": [
     ".oxfmtrc.json",
     ".oxlintrc.json",
-    "LICENSE",
-    "plugin",
-    "README.md"
+    "plugin"
   ],
   "type": "module",
   "scripts": {
