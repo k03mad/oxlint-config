@@ -188,6 +188,7 @@
     "unicorn/no-array-reduce": "off",
     "unicorn/no-null": "off",
     "unicorn/no-process-exit": "off",
+    "unicorn/number-literal-case": "off",
     "unicorn/require-array-join-separator": "off",
 
     "array-callback-return": "off",
